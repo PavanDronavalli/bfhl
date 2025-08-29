@@ -1,0 +1,24 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 300px;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.response {
+  margin-top: 20px;
+  text-align: left;
+  background: #f0f0f0;
+  padding: 15px;
+  border-radius: 8px;
+}
